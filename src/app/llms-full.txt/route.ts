@@ -17,6 +17,7 @@ export async function GET() {
     `- Official Domain: ${COMPANY.siteUrl}`,
     `- General Contact: ${COMPANY.contact.emailGeneral}`,
     `- Export & Wholesale Desk: ${COMPANY.contact.emailExport}`,
+    `- Accounting & Finance: ${COMPANY.contact.emailAccounting}`,
     `- PDF Product Catalog: ${COMPANY.siteUrl}${COMPANY.catalogPdfUrl}`,
     "",
     "## 2. Manufacturing & Material Engineering",

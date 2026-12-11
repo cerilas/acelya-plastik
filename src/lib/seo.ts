@@ -120,6 +120,12 @@ export function buildOrganizationJsonLd(locale: Locale) {
             email: COMPANY.contact.emailGeneral,
             availableLanguage: ["Turkish", "English"],
           },
+          {
+            "@type": "ContactPoint",
+            contactType: "billing support",
+            email: COMPANY.contact.emailAccounting,
+            availableLanguage: ["Turkish", "English"],
+          },
         ],
       },
       {

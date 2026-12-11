@@ -5,7 +5,7 @@ export const COMPANY = {
   shortName: "Açelya Plastik",
   domain: "www.acelyaplastik.com",
   siteUrl: "https://www.acelyaplastik.com",
-  catalogPdfUrl: "/catalog/acelya-outdoor-catalog.pdf?v=2",
+  catalogPdfUrl: "/catalog/acelya-outdoor-catalog.pdf?v=3",
   taxOffice: "ŞEHİTKAMİL",
   taxNumber: "0051515416",
   address: {
@@ -30,7 +30,8 @@ export const COMPANY = {
   },
   contact: {
     emailGeneral: "info@acelyaplastik.com",
-    emailExport: "export@acelyaplastik.com",
+    emailExport: "ihracat@acelyaplastik.com",
+    emailAccounting: "muhasebe@acelyaplastik.com",
     workingHoursTr: "Pazartesi – Cumartesi · 08:30 – 18:00 (GMT+3)",
     workingHoursEn: "Monday – Saturday · 08:30 – 18:00 (GMT+3)",
   },

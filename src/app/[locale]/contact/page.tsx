@@ -131,6 +131,18 @@ export default async function ContactPage({
                         {COMPANY.contact.emailGeneral}
                       </a>
                     </div>
+
+                    <div className="border-t border-line-dark pt-2.5">
+                      <span className="block text-[11px] font-mono uppercase text-neutral-400">
+                        {dict.contact.emailAccountingLabel}
+                      </span>
+                      <a
+                        href={`mailto:${COMPANY.contact.emailAccounting}`}
+                        className="mt-0.5 inline-block font-mono text-sm text-neutral-200 hover:text-brand-gold"
+                      >
+                        {COMPANY.contact.emailAccounting}
+                      </a>
+                    </div>
                   </div>
 
                   {/* Operating Hours */}

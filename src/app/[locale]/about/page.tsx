@@ -171,6 +171,37 @@ export default async function AboutPage({
               </div>
               <div className="grid grid-cols-1 gap-1 py-4 sm:grid-cols-3">
                 <dt className="font-semibold text-ink-secondary">
+                  {dict.about.legalLabels.emails}
+                </dt>
+                <dd className="font-mono text-xs sm:text-sm space-y-1 text-ink sm:col-span-2">
+                  <div>
+                    <a
+                      href={`mailto:${COMPANY.contact.emailGeneral}`}
+                      className="hover:text-brand-gold-text underline decoration-line underline-offset-4"
+                    >
+                      {COMPANY.contact.emailGeneral}
+                    </a>
+                  </div>
+                  <div>
+                    <a
+                      href={`mailto:${COMPANY.contact.emailExport}`}
+                      className="hover:text-brand-gold-text underline decoration-line underline-offset-4"
+                    >
+                      {COMPANY.contact.emailExport}
+                    </a>
+                  </div>
+                  <div>
+                    <a
+                      href={`mailto:${COMPANY.contact.emailAccounting}`}
+                      className="hover:text-brand-gold-text underline decoration-line underline-offset-4"
+                    >
+                      {COMPANY.contact.emailAccounting}
+                    </a>
+                  </div>
+                </dd>
+              </div>
+              <div className="grid grid-cols-1 gap-1 py-4 sm:grid-cols-3">
+                <dt className="font-semibold text-ink-secondary">
                   {dict.about.legalLabels.web}
                 </dt>
                 <dd className="font-mono text-ink sm:col-span-2">

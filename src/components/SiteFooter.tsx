@@ -121,22 +121,32 @@ export function SiteFooter({ locale, dict }: SiteFooterProps) {
                   ? COMPANY.address.fullTr
                   : COMPANY.address.fullEn}
               </p>
-              <p>
-                <a
-                  href={`mailto:${COMPANY.contact.emailGeneral}`}
-                  className="text-white underline decoration-brand-gold/60 underline-offset-4 hover:text-brand-gold"
-                >
-                  {COMPANY.contact.emailGeneral}
-                </a>
-              </p>
-              <p>
-                <a
-                  href={`mailto:${COMPANY.contact.emailExport}`}
-                  className="text-neutral-300 underline decoration-neutral-600 underline-offset-4 hover:text-brand-gold"
-                >
-                  {COMPANY.contact.emailExport}
-                </a>
-              </p>
+              <div className="space-y-1.5 font-mono text-xs">
+                <p>
+                  <a
+                    href={`mailto:${COMPANY.contact.emailGeneral}`}
+                    className="text-white underline decoration-brand-gold/60 underline-offset-4 hover:text-brand-gold"
+                  >
+                    {COMPANY.contact.emailGeneral}
+                  </a>
+                </p>
+                <p>
+                  <a
+                    href={`mailto:${COMPANY.contact.emailExport}`}
+                    className="text-neutral-300 underline decoration-neutral-600 underline-offset-4 hover:text-brand-gold"
+                  >
+                    {COMPANY.contact.emailExport}
+                  </a>
+                </p>
+                <p>
+                  <a
+                    href={`mailto:${COMPANY.contact.emailAccounting}`}
+                    className="text-neutral-300 underline decoration-neutral-600 underline-offset-4 hover:text-brand-gold"
+                  >
+                    {COMPANY.contact.emailAccounting}
+                  </a>
+                </p>
+              </div>
               <p className="text-xs text-neutral-400">
                 {locale === "tr"
                   ? COMPANY.contact.workingHoursTr
