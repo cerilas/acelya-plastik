@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Açelya Plastik — Açelya Outdoor Kurumsal Web Sitesi (`www.acelyaplastik.com`)
 
-## Getting Started
+**AÇELYA PLASTİK SAN. VE TİC. LTD. ŞTİ.** (Gaziantep Başpınar 3. Organize Sanayi Bölgesi) için geliştirilmiş, Türkçe ve İngilizce çok dilli (`TR` / `EN`), SEO ve GEO (Generative Engine Optimization) uyumlu modern kurumsal web sitesi ve dijital ürün kataloğu.
 
-First, run the development server:
+## Kurumsal Künye
+
+- **Ticari Ünvan:** AÇELYA PLASTİK SAN. VE TİC. LTD. ŞTİ.
+- **Marka:** Açelya Outdoor
+- **Adres:** BAŞPINAR(ORGANİZE) OSB MAH. O.S.B 3. BÖLGE KAMİL ŞERBETÇİ BUL. NO:22 ŞEHİTKAMİL/GAZİANTEP
+- **Vergi Dairesi / Vergi No:** ŞEHİTKAMİL / 0051515416
+- **Alan Adı:** `https://www.acelyaplastik.com`
+
+## Teknik Mimari
+
+- **Framework:** Next.js 16 (App Router, Cache Components, Partial Prefetching, TypeScript)
+- **Çoklu Dil (i18n):** `/tr` ve `/en` alt yolları, `src/proxy.ts` üzerinden `Accept-Language` yönlendirmesi ve sayfa bazlı `hreflang` (`tr`, `en`, `x-default`) etiketleri
+- **Veri Katmanı:** Veritabanı veya yönetim paneli bağımlılığı olmaksızın tipli statik katalog yapısı (`src/data/catalog.ts`, `src/data/company.ts`, `src/data/articles.ts`, `src/data/faqs.ts`)
+- **SEO & GEO:**
+  - Dinamik `/sitemap.xml` ve `/robots.txt`
+  - Yapay zeka arama motorları için `/llms.txt` ve `/llms-full.txt`
+  - Zengin JSON-LD şemaları (`Organization`, `Manufacturer`, `WebSite`, `Product`, `ItemList`, `Article`, `FAQPage`, `BreadcrumbList`)
+- **Dijital Katalog:** Gömülü görüntüleyici ve doğrudan indirilebilir vektörel PDF (`/catalog/acelya-outdoor-catalog.pdf`)
+
+## Yerel Geliştirme
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Üretim derlemesi:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm run start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Railway Deployment
 
-## Learn More
+Proje herhangi bir veritabanı veya ortam değişkeni gerektirmeden **Railway** üzerinde doğrudan çalışacak şekilde yapılandırılmıştır (`railway.json`):
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Build Command:** `npm run build`
+- **Start Command:** `npm run start` (`0.0.0.0:${PORT:-3000}`)
+- **Healthcheck Endpoint:** `/api/health`
