@@ -68,16 +68,24 @@ export default async function ProductsPage({
       <section className="bg-surface py-14 border-b border-line">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {CATEGORIES.map((cat) => {
+            {CATEGORIES.map((cat, idx) => {
               const count = getProductsByCategory(cat.slug).length;
               const href = localePath(locale, `/products/${cat.slug}`);
+              const isWideLast = idx === CATEGORIES.length - 1 && CATEGORIES.length % 3 === 1;
               return (
                 <div
                   key={cat.slug}
-                  className="flex flex-col justify-between overflow-hidden rounded-md border border-line bg-canvas"
+                  className={`flex flex-col justify-between overflow-hidden rounded-md border border-line bg-canvas ${
+                    isWideLast ? "md:col-span-2 lg:col-span-3" : ""
+                  }`}
                 >
                   <div>
-                    <Link href={href} className="block aspect-[16/10] overflow-hidden">
+                    <Link
+                      href={href}
+                      className={`block overflow-hidden ${
+                        isWideLast ? "aspect-[16/10] lg:aspect-[24/8]" : "aspect-[16/10]"
+                      }`}
+                    >
                       <img
                         src={cat.image}
                         alt={tText(cat.name, locale)}

@@ -84,7 +84,7 @@ const tr = {
     categoriesEyebrow: "DIŞ MEKAN KOLEKSİYONLARI",
     categoriesTitle: "Ürün Gruplarımız",
     categoriesSubtitle:
-      "Ticari konaklama projeleri, restoran-kafe zincirleri ve toptan dağıtım kanalları için tasarlanan altı ana ürün grubu.",
+      "Ticari konaklama projeleri, restoran-kafe zincirleri ve toptan dağıtım kanalları için tasarlanan yedi ana ürün grubu.",
     viewAllProducts: "Tüm Ürünler",
     signatureEyebrow: "SEÇKİN MODELLER",
     signatureTitle: "Teknik Detay ve İhracat Kapasitesi",
@@ -389,7 +389,7 @@ const en: typeof tr = {
     categoriesEyebrow: "OUTDOOR LIVING LINES",
     categoriesTitle: "Product Collections",
     categoriesSubtitle:
-      "Six dedicated product categories engineered for hospitality projects, café franchises, event fleets, and retail distribution.",
+      "Seven dedicated product categories engineered for hospitality projects, café franchises, event fleets, and retail distribution.",
     viewAllProducts: "All Products",
     signatureEyebrow: "SIGNATURE SELECTIONS",
     signatureTitle: "Technical Specifications & Export Capacity",

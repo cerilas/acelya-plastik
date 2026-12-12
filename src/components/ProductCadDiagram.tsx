@@ -135,6 +135,34 @@ export function ProductCadDiagram({
           </g>
         )}
 
+        {cadProfile === "swing" && (
+          <g stroke="#181817" strokeWidth="1.5" fill="none">
+            {/* Arch Stand & Circular Base */}
+            <ellipse cx="145" cy="171" rx="58" ry="5" />
+            <path d="M185 170 C215 110, 195 36, 138 30" strokeWidth="2" />
+            <line x1="138" y1="30" x2="138" y2="54" stroke="#8A681B" strokeDasharray="3 2" />
+            {/* Cocoon Basket */}
+            <ellipse cx="138" cy="100" rx="38" ry="46" strokeWidth="1.6" />
+            <path d="M108 112 C122 128, 154 128, 168 112" stroke="#8A681B" strokeWidth="1.1" />
+            {/* Side Profile */}
+            <ellipse cx="268" cy="100" rx="28" ry="44" stroke="#52504A" />
+            <line x1="268" y1="30" x2="268" y2="56" stroke="#8A681B" strokeDasharray="3 2" />
+            <line x1="238" y1="172" x2="298" y2="172" strokeWidth="2" />
+          </g>
+        )}
+
+        {cadProfile === "stool" && (
+          <g stroke="#181817" strokeWidth="1.5" fill="none">
+            {/* Front Elevation */}
+            <path d="M84 96 L136 96 L144 176 L132 176 L128 112 L92 112 L88 176 L76 176 Z" />
+            <line x1="90" y1="120" x2="130" y2="164" stroke="#8A681B" strokeWidth="1" />
+            <line x1="130" y1="120" x2="90" y2="164" stroke="#8A681B" strokeWidth="1" />
+            {/* Top Plan View */}
+            <rect x="228" y="88" width="64" height="64" rx="5" />
+            <rect x="236" y="96" width="48" height="48" rx="3" stroke="#A39E93" strokeWidth="0.9" />
+          </g>
+        )}
+
         {/* Dimension Callout Lines in Brand Gold */}
         <g stroke="#886518" fill="#886518" fontSize="9.5" fontFamily="monospace">
           {/* Width Line */}

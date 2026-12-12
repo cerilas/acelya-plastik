@@ -166,13 +166,18 @@ export default async function HomePage({
           </div>
 
           <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {CATEGORIES.map((cat) => {
+            {CATEGORIES.map((cat, idx) => {
               const count = getProductsByCategory(cat.slug).length;
+              const isWideLast = idx === CATEGORIES.length - 1 && CATEGORIES.length % 3 === 1;
               return (
                 <Link
                   key={cat.slug}
                   href={localePath(locale, `/products/${cat.slug}`)}
-                  className="group relative aspect-[16/11] overflow-hidden rounded-md border border-line bg-obsidian"
+                  className={`group relative overflow-hidden rounded-md border border-line bg-obsidian ${
+                    isWideLast
+                      ? "aspect-[16/10] sm:col-span-2 lg:col-span-3 lg:aspect-[21/7]"
+                      : "aspect-[16/11]"
+                  }`}
                 >
                   <img
                     src={cat.image}
