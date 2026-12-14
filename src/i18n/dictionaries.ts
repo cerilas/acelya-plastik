@@ -223,10 +223,10 @@ const tr = {
     eyebrow: "DİJİTAL ÜRÜN PORTFÖYÜ",
     heading: "Açelya Outdoor Dijital Katalog",
     subtitle:
-      "2026–2027 dış mekan koleksiyonumuzun 68 sayfalık genişletilmiş edisyonunu; 39 modelin teknik ölçülerini, CAD çizimlerini ve konteyner yükleme tablolarını dijital PDF kataloğumuz üzerinden inceleyebilir veya cihazınıza indirebilirsiniz.",
+      "2026–2027 dış mekan koleksiyonumuzun 66 sayfalık resmi Açelya Outdoor dijital kataloğunu inceleyebilir, teknik ölçü ve konteyner yükleme tablolarıyla birlikte PDF olarak indirebilirsiniz.",
     downloadBtn: "Kataloğu İndir (PDF)",
     openNewTab: "Yeni Sekmede Aç",
-    specsSummary: "Format: 68 Sayfa Yatay A4 Genişletilmiş Edisyon · Türkçe & İngilizce · Vektörel PDF",
+    specsSummary: "Format: 66 Sayfa Resmi Açelya Outdoor Kataloğu · Türkçe & İngilizce · PDF",
     fallbackText: "Tarayıcınız gömülü PDF görüntülemeyi desteklemiyorsa kataloğu doğrudan indirebilirsiniz.",
   },
   news: {
@@ -528,10 +528,10 @@ const en: typeof tr = {
     eyebrow: "DIGITAL PRODUCT PORTFOLIO",
     heading: "Açelya Outdoor Digital Catalog",
     subtitle:
-      "Browse or download the expanded 68-page 2026–2027 Açelya Outdoor vector PDF catalog featuring 39 models, CAD blueprints, lifestyle spreads, and container/truck loading tables.",
+      "Browse or download the official 66-page 2026–2027 Açelya Outdoor product catalog featuring complete product specifications, dimensions, colorways, and container loading tables.",
     downloadBtn: "Download Catalog (PDF)",
     openNewTab: "Open in New Tab",
-    specsSummary: "Format: 68-Page Landscape A4 Expanded Edition · Bilingual TR/EN · Vector PDF",
+    specsSummary: "Format: 66-Page Official Açelya Outdoor Catalog · PDF",
     fallbackText: "If your browser does not display embedded PDFs inline, please download the catalog directly.",
   },
   news: {
