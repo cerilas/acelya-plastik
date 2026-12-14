@@ -53,8 +53,8 @@ export function HeroSlider({ locale, dict }: HeroSliderProps) {
             <img
               src={slide.image}
               alt={slide.imageAlt}
-              width={1600}
-              height={900}
+              width={2688}
+              height={1512}
               {...(idx === 0
                 ? { fetchPriority: "high" as const }
                 : { fetchPriority: "low" as const, loading: "lazy" as const })}
