@@ -239,7 +239,7 @@ const tr = {
   },
   contact: {
     eyebrow: "FABRİKA & İHRACAT MASASI",
-    heading: "İletişim ve Teklif Formu",
+    heading: "İletişim ve Kurumsal Bilgiler",
     subtitle:
       "Toptan alım, ihracat konteyner yüklemesi, otel/restoran projeleri ve bayilik talepleriniz için Gaziantep üretim merkezimizle doğrudan iletişime geçin.",
     hubTitle: "Üretim Merkezi ve Kurumsal Bilgiler",
@@ -544,7 +544,7 @@ const en: typeof tr = {
   },
   contact: {
     eyebrow: "FACTORY & EXPORT DESK",
-    heading: "Contact & Wholesale Quote",
+    heading: "Contact & Corporate Information",
     subtitle:
       "Connect directly with our Gaziantep manufacturing headquarters for container export quotations, full-truckload pricing, hospitality projects, and distribution inquiries.",
     hubTitle: "Manufacturing Headquarters & Legal Registry",
