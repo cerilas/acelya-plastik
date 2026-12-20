@@ -92,7 +92,7 @@ export const ARTICLES: Article[] = [
       tr: "3 dk okuma",
       en: "3 min read",
     },
-    image: "/images/categories/rattan-sets.webp",
+    image: "/images/catalog-2026/bamboo-set-80x140.webp",
     title: {
       tr: "İhracat Lojistiğinde 40' HC Konteyner ve Tır Yükleme Optimizasyonu",
       en: "Optimizing 40' HC Container & Full-Truck Freight Density in B2B Furniture",

@@ -152,7 +152,7 @@ export const CATEGORIES: Category[] = [
       tr: "Otel, restoran, kafe ve konut terasları için UV-8 katkılı %100 orijinal polipropilen ve rattan dokulu enjeksiyon kalıp teknolojisiyle üretilen, yüksek yük taşıma kapasiteli ve konteyner istif verimliliğine sahip sandalye, koltuk ve tabure koleksiyonu.",
       en: "Engineered with UV-8 stabilized virgin polypropylene and woven rattan-texture injection molding for hotels, cafés, and residential terraces, combining high static load ratings with maximum container stacking density.",
     },
-    image: "/images/catalog-2026/nero-beach.webp",
+    image: "/images/catalog-2026/nero-studio.webp",
   },
   {
     slug: "rattan-sets",
@@ -311,8 +311,8 @@ export const PRODUCTS: Product[] = [
     images: [
       "/images/catalog-2026/nero-studio.webp",
       "/images/catalog-2026/nero-kolsuz.webp",
-      "/images/catalog-2026/nero-beach.webp",
       "/images/catalog-2026/nero-coast.webp",
+      "/images/catalog-2026/nero-garden.webp",
     ],
     colors: [
       COLORS.white,
@@ -984,7 +984,10 @@ export const PRODUCTS: Product[] = [
       tr: "Tek çift oluklu ihracat kolisi",
       en: "Single double-wall BC-flute export carton",
     },
-    images: ["/images/categories/rattan-sets.webp", "/images/hero/hero-lounge.webp"],
+    images: [
+      "/images/catalog-2026/linar-set.webp",
+      "/images/catalog-2026/alaska-small-set.webp",
+    ],
     colors: [COLORS.earthTaupe, COLORS.anthracite, COLORS.sandBeige],
     specs: {
       widthCm: 132,
