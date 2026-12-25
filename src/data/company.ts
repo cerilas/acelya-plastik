@@ -5,7 +5,7 @@ export const COMPANY = {
   shortName: "Açelya Plastik",
   domain: "www.acelyaplastik.com",
   siteUrl: "https://www.acelyaplastik.com",
-  catalogPdfUrl: "/catalog/acelya-outdoor-catalog.pdf?v=10",
+  catalogPdfUrl: "/catalog/acelya-outdoor-catalog.pdf?v=11",
   taxOffice: "ŞEHİTKAMİL",
   taxNumber: "0051515416",
   address: {
